@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>bài 3</title>
+</head>
+<body>
+<script>
+  let nhapVao = prompt("Nhập tháng năm(MM/yyyy)");
+  if (!/^(0[1-9]|1[0-2])\/\d{4}$/.test(nhapVao)) {
+    console.log("Nhập tháng năm không hợp lệ");
+  } else {
+    let thang = Number(nhapVao.substring(0, 2));
+    let nam = Number(nhapVao.substring(3, 7));
+    let soNgay;
+    if (thang === 2) {
+      if ((nam % 4 === 0 && nam % 100 !== 0) || nam % 400 === 0) {
+        soNgay = 29;
+      } else {
+        soNgay = 28;
+      }
+    } else if (thang === 4 || thang === 6 || thang === 9 || thang === 11) {
+      soNgay = 30
+    } else {
+      soNgay = 31
+    }
+    console.log("Số ngày", soNgay);
+  }
+</script>
+</body>
+</html>

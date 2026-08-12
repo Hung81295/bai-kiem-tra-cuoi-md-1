@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>bài 2</title>
+</head>
+<body>
+<script>
+  function soHoanHoa(n) {
+    let tong = 0;
+    for (let i = 0; i < n; i++) {
+      if (n % i === 0) {
+        tong += i;
+      }
+    }
+    return tong === n;
+  }
+
+  let n = Number(prompt("Nhập số nguyên dương:"));
+  console.log(soHoanHoa(n));
+</script>
+</body>
+</html>
