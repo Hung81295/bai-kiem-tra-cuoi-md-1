@@ -24,12 +24,15 @@ let chuoiHtml = "";
 chuoiHtml += `
    <table>
       <thead>
-          <th>STT</th>
-          <th>Họ Tên</th>
-          <th>Ngày Tháng Năm Sinh</th>
-          <th>Địa Chỉ</th>
-          <th>Lương</th>
-          <th>Chức Vụ</th>
+        <tr>
+           <th>STT</th>
+           <th>Họ Tên</th>
+           <th>Ngày Tháng Năm Sinh</th>
+           <th>Địa Chỉ</th>
+           <th>Lương</th>
+           <th>Chức Vụ</th>
+        </tr>
+
       </thead>
    <tbody>
   `;
