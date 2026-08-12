@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>bài 1</title>
+</head>
+<body>
+<script>
+  let a=[];
+  let n=Number(prompt("Nhập các số phần tử"));
+  while (n<50){
+    n=Number(prompt("Nhập lại n<=50:"));
+  }
+  for (let i = 0; i < n; i++) {
+    a[i]=Number(prompt("Nhập a["+i+"]: "));
+  }
+  console.log(a);
+  let tong=0;
+  let dem=0;
+  for (let i = 0; i < n; i++) {
+    if(a[i]%3===0){
+tong=tong+a[i];
+dem++;
+    }
+  }
+  if(dem>0){
+    console.log("Trung bình cộng:", tong/dem)
+  }else {
+    console.log("Không có số chia hết cho 3")
+  }
+</script>
+</body>
+</html>
